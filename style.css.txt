@@ -1,0 +1,409 @@
+/* ===========================
+   Doblink IT College CSS
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0d0d0d;
+color:#fff;
+line-height:1.7;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+a{
+text-decoration:none;
+color:#fff;
+}
+
+/* ===========================
+   Courses
+=========================== */
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.course-card{
+background:#1a1a1a;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+border:2px solid transparent;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.course-card:hover{
+transform:translateY(-10px);
+border-color:#ff9800;
+}
+
+.course-card h3{
+color:#ff9800;
+margin-bottom:15px;
+font-size:26px;
+}
+
+.course-card p{
+color:#ddd;
+margin-bottom:15px;
+}
+
+.course-card ul{
+margin-left:20px;
+margin-bottom:20px;
+}
+
+.course-card li{
+margin-bottom:10px;
+}
+
+/* ===========================
+   Fee Cards
+=========================== */
+
+.fee-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.fee-card{
+background:#1b1b1b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.fee-card:hover{
+background:#252525;
+transform:translateY(-8px);
+}
+
+.fee-card h3{
+color:#ff9800;
+margin-bottom:20px;
+}
+
+.fee-card p{
+margin:12px 0;
+}
+
+/* ===========================
+   Features
+=========================== */
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.feature{
+background:#1b1b1b;
+padding:20px;
+border-radius:10px;
+text-align:center;
+font-weight:600;
+}
+
+/* ===========================
+   Contact
+=========================== */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+/* ===========================
+   Map
+=========================== */
+
+.map iframe{
+border-radius:15px;
+}
+
+/* ===========================
+   CTA
+=========================== */
+
+.cta{
+background:#ff9800;
+color:#000;
+text-align:center;
+}
+
+.cta h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.cta p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.cta .btn{
+background:#000;
+color:#fff;
+}
+
+.cta .btn:hover{
+background:#fff;
+color:#000;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+background:#111;
+padding-top:60px;
+}
+
+footer .container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.footer-box h2,
+.footer-box h3{
+color:#ff9800;
+margin-bottom:15px;
+}
+
+.footer-box p,
+.footer-box li{
+color:#ccc;
+margin-bottom:10px;
+list-style:none;
+}
+
+.footer-box a:hover{
+color:#ff9800;
+}
+
+footer hr{
+margin-top:40px;
+border:1px solid #333;
+}
+
+/* ===========================
+   WhatsApp Floating Button
+=========================== */
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+color:#fff;
+box-shadow:0 5px 15px rgba(0,0,0,.4);
+transition:.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+header .container{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+text-align:center;
+padding-top:20px;
+}
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:36px;
+}
+
+.section-title{
+font-size:30px;
+}
+
+.logo h2{
+font-size:22px;
+}
+
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* Header */
+
+header{
+background:#111;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+header .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+}
+
+.logo h2{
+color:#ff9800;
+font-size:26px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+/* Hero */
+
+.hero{
+padding:80px 0;
+background:linear-gradient(135deg,#111,#1c1c1c);
+}
+
+.hero-content{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:52px;
+margin-bottom:20px;
+color:#ff9800;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:30px;
+color:#ddd;
+}
+
+.hero-image{
+flex:1;
+}
+
+.hero-image img{
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.5);
+}
+
+/* Buttons */
+
+.btn,
+.btn2,
+.course-btn{
+display:inline-block;
+padding:14px 30px;
+margin:8px;
+background:#ff9800;
+color:#000;
+border-radius:40px;
+font-weight:700;
+transition:.3s;
+}
+
+.btn:hover,
+.btn2:hover,
+.course-btn:hover{
+background:#fff;
+transform:translateY(-3px);
+}
+
+/* Sections */
+
+section{
+padding:70px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#ff9800;
+}
+
+/* About */
+
+.about p{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:18px;
+color:#ddd;
+}
